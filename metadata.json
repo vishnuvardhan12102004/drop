@@ -1,0 +1,6 @@
+{
+  "name": "LifeDrop",
+  "description": "Blood Donor Finder connecting patients with nearby voluntary blood donors, availability tracking, and donation camp management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

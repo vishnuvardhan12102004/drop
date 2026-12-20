@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">LifeDrop</string>
+    <string name="tagline">Donate Blood, Save Lives</string>
+    <string name="local_mode_banner">Stored locally on this device. Cloud sync is disabled because Firebase setup was declined.</string>
+    <string name="medical_eligibility_reminder">Medical eligibility must be confirmed by a certified blood bank physician before every donation (typically 90 days between whole-blood donations).</string>
+    <string name="privacy_phone_masked">Phone numbers are masked to protect donor privacy. Direct calling respects each donor\'s consent setting.</string>
+</resources>
